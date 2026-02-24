@@ -367,4 +367,5 @@ Leverage free tiers of best-in-class cloud providers.
 
 ---
 
-*Notes extracted from Gemini chat. Double-check responses for accuracy.*
+*Notes extracted from Gemini chat. Double-check responses for accuracy.*  
+*Compiled with **Composer** (Cursor AI)*

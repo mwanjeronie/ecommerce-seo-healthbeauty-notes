@@ -1,29 +1,51 @@
-# SEO for Indexable eCommerce Sites — Notes
+# SEO for Indexable eCommerce Sites — Knowledge Base
 
-Comprehensive notes extracted from a [Gemini chat](https://gemini.google.com/share/74b73b46ac35) on building an eCommerce site properly indexed by Google and all search engines, with focus on the **Health & Beauty** niche.
+Comprehensive notes on building SEO-optimized eCommerce sites, with a focus on the Health & Beauty niche. Covers site architecture, technical SEO, tech stack selection, headless commerce, MedusaJS, and zero-budget deployment strategies.
 
-## Contents
+> Compiled from a [Gemini AI conversation](https://gemini.google.com/share/74b73b46ac35) (February 24, 2026)
 
-- **[SEO-Indexable-eCommerce-Health-Beauty.md](notes/SEO-Indexable-eCommerce-Health-Beauty.md)** — Full notes covering:
-  - Core SEO foundations for eCommerce
-  - SEO-friendly Health & Beauty category structure
-  - Tech stack options (SaaS vs Headless)
-  - Free & non-opinionated stacks (Medusa, Saleor, Bagisto)
-  - Building from scratch vs Headless
-  - Understanding Headless commerce
-  - Medusa vs from scratch + deployment ease
-  - Medusa examples, learning curve, cost, vibe coding
-  - Zero budget blueprint
+## What's Inside
 
-## Folder Structure
+| Topic | Key Takeaway |
+|---|---|
+| **Site Architecture** | Flat hierarchy, breadcrumbs, canonical tags to tame faceted navigation |
+| **Technical SEO** | Mobile-first indexing, Core Web Vitals, XML sitemaps, structured data |
+| **Health & Beauty Categories** | Three SEO pathways: Product Type, Concern, and Ingredient |
+| **Tech Stack Comparison** | SaaS (Shopify) vs. Headless (MedusaJS/Saleor) vs. Pure Scratch |
+| **Headless Commerce Explained** | The restaurant analogy — Kitchen (backend) separated from Dining Room (frontend) via API |
+| **MedusaJS Deep Dive** | Real-world examples, learning curve, cost breakdown, vibe coding with Cursor |
+| **Zero-Budget Blueprint** | Full $0 stack using MedusaJS + Supabase + Vercel + Cursor |
+
+## File Structure
 
 ```
-him/
 ├── README.md
 └── notes/
-    └── SEO-Indexable-eCommerce-Health-Beauty.md
+    └── seo-ecommerce-complete-guide.md    # Full detailed notes (9 sections)
 ```
+
+## Quick Start Reading
+
+Start with the [complete guide](notes/seo-ecommerce-complete-guide.md). If you're short on time, jump to:
+
+- **Section 4** — Free & non-opinionated open-source stack comparison
+- **Section 6** — What "headless" actually means (the restaurant analogy)
+- **Section 9** — Zero-budget blueprint to launch for $0
+
+## Recommended Stack (TL;DR)
+
+For a Health & Beauty eCommerce store in 2026 with zero budget:
+
+| Component | Tool | Cost |
+|---|---|---|
+| Commerce Backend | MedusaJS | $0 |
+| Database | Supabase (free tier) | $0 |
+| Frontend | Next.js on Vercel | $0 |
+| CMS | Payload CMS (self-hosted) | $0 |
+| Payments | Stripe (per-transaction only) | $0 base |
+| AI Dev Tool | Cursor | $0 |
 
 ---
 
-*Source: [Gemini Chat](https://gemini.google.com/share/74b73b46ac35) | February 24, 2026*
+*Last updated: February 24, 2026*  
+*Compiled with **Composer** (Cursor AI)*

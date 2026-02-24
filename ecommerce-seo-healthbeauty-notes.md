@@ -541,4 +541,5 @@ Are you in Health & Beauty specifically?
 
 ---
 
-*Notes compiled from a Gemini AI conversation covering eCommerce SEO best practices, Health & Beauty niche strategy, headless commerce architecture, and MedusaJS ecosystem — Feb 2026.*
+*Notes compiled from a Gemini AI conversation covering eCommerce SEO best practices, Health & Beauty niche strategy, headless commerce architecture, and MedusaJS ecosystem — Feb 2026.*  
+*Compiled with **Composer** (Cursor AI)*
