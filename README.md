@@ -1,39 +1,29 @@
-# Gemini Chat Notes
+# SEO for Indexable eCommerce Sites — Notes
 
-> **Note:** The source chat at [https://gemini.google.com/share/74b73b46ac35](https://gemini.google.com/share/74b73b46ac35) requires Google authentication to view. This folder is set up to hold comprehensive notes once the content is available.
+Comprehensive notes extracted from a [Gemini chat](https://gemini.google.com/share/74b73b46ac35) on building an eCommerce site properly indexed by Google and all search engines, with focus on the **Health & Beauty** niche.
 
-## How to Add Notes
+## Contents
 
-If you have access to the Gemini chat, you can:
-
-1. **Copy the chat content** from the shared conversation
-2. **Paste it** into a new file (e.g., `raw-chat-content.md`) in this folder
-3. Ask me to create a comprehensive detailed note from it
-
-Alternatively, you can paste the content directly in a follow-up message and I'll create the notes.
+- **[SEO-Indexable-eCommerce-Health-Beauty.md](notes/SEO-Indexable-eCommerce-Health-Beauty.md)** — Full notes covering:
+  - Core SEO foundations for eCommerce
+  - SEO-friendly Health & Beauty category structure
+  - Tech stack options (SaaS vs Headless)
+  - Free & non-opinionated stacks (Medusa, Saleor, Bagisto)
+  - Building from scratch vs Headless
+  - Understanding Headless commerce
+  - Medusa vs from scratch + deployment ease
+  - Medusa examples, learning curve, cost, vibe coding
+  - Zero budget blueprint
 
 ## Folder Structure
 
 ```
 him/
-├── README.md           # This file
-└── notes/              # Comprehensive notes (to be created)
-    └── gemini-chat-notes.md
-```
-
-## Pushing to GitHub
-
-Once the notes are created, you can push to GitHub:
-
-```bash
-git init
-git add .
-git commit -m "Add comprehensive notes from Gemini chat"
-git branch -M main
-git remote add origin <your-github-repo-url>
-git push -u origin main
+├── README.md
+└── notes/
+    └── SEO-Indexable-eCommerce-Health-Beauty.md
 ```
 
 ---
 
-*Last updated: February 24, 2025*
+*Source: [Gemini Chat](https://gemini.google.com/share/74b73b46ac35) | February 24, 2026*
